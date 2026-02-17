@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | InterConnectPro - Professional Learning Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Resources.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <button id="themeToggle" aria-label="Toggle dark/light mode">
+            <span class="sun-icon">☀️</span>
+            <span class="moon-icon">🌙</span>
+            <span class="toggle-slider"></span>
+        </button>
+    </div>
+
+    <!-- Premium Navigation -->
+    <header class="header resources-header" id="main-header">
+        <div class="container">
+            <nav class="navbar premium-navbar">
+                <!-- Logo with CSS-based network symbol -->
+                <a href="index.html" class="logo premium-logo">
+                    <div class="logo-mark" aria-label="InterConnectPro Logo">
+                        <div class="network-node node-1"></div>
+                        <div class="network-node node-2"></div>
+                        <div class="network-node node-3"></div>
+                        <div class="network-connection connection-1"></div>
+                        <div class="network-connection connection-2"></div>
+                        <div class="network-connection connection-3"></div>
+                    </div>
+                    <span class="logo-text premium-logo-text">
+                        Inter<span class="logo-highlight">Connect</span><span class="logo-pro">Pro</span>
+                    </span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <ul class="nav-menu premium-nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">Home</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">About</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">Services</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-link premium-nav-link active">
+                            <span class="nav-link-text">Resources</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+
+                     </li>
+    <li class="nav-item">
+        <a href="dashboard.html" class="nav-link premium-nav-link">
+            <span class="nav-link-text">Dashboard</span>
+            <span class="nav-link-indicator"></span>
+        </a>
+    </li>
+
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">Contact</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    
+                    <!-- CTA Buttons -->
+                    <li class="nav-item premium-nav-cta">
+    <div class="nav-cta-group">
+        <a href="login.html" class="btn btn-secondary btn-nav">
+            <span class="btn-icon">→</span>
+            <span class="btn-text">Sign In</span>
+        </a>
+    </div>
+</li>
+                <!-- Mobile Menu Button -->
+                <button class="hamburger premium-hamburger" id="premium-hamburger" 
+                        aria-label="Toggle menu" 
+                        aria-expanded="false"
+                        aria-controls="premium-mobile-nav">
+                    <span class="hamburger-line line-1"></span>
+                    <span class="hamburger-line line-2"></span>
+                    <span class="hamburger-line line-3"></span>
+                    <span class="hamburger-circle"></span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+        <div class="mobile-nav premium-mobile-nav" id="premium-mobile-nav">
+            <div class="mobile-nav-header">
+                <div class="mobile-logo">
+                    <div class="logo-mark mobile-logo-mark">
+                        <div class="network-node node-1"></div>
+                        <div class="network-node node-2"></div>
+                        <div class="network-node node-3"></div>
+                    </div>
+                    <span class="mobile-logo-text">InterConnectPro</span>
+                </div>
+                <button class="mobile-close-btn" id="mobile-close-btn" aria-label="Close menu">
+                    <span class="close-icon"></span>
+                </button>
+            </div>
+            
+            <ul class="mobile-menu premium-mobile-menu">
+                <li class="mobile-item">
+                    <a href="index.html" class="mobile-link">
+                        <span class="mobile-link-icon">🏠</span>
+                        <span class="mobile-link-text">Home</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="about.html" class="mobile-link">
+                        <span class="mobile-link-icon">ℹ️</span>
+                        <span class="mobile-link-text">About</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="services.html" class="mobile-link">
+                        <span class="mobile-link-icon">🛠️</span>
+                        <span class="mobile-link-text">Services</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="resources.html" class="mobile-link active">
+                        <span class="mobile-link-icon">📚</span>
+                        <span class="mobile-link-text">Resources</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="contact.html" class="mobile-link">
+                        <span class="mobile-link-icon">📞</span>
+                        <span class="mobile-link-text">Contact</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                
+                <!-- Mobile CTA -->
+                <li class="mobile-cta">
+                    <div class="mobile-cta-group">
+                        <a href="login.html" class="btn btn-secondary btn-mobile">
+                            <span class="btn-icon">→</span>
+                            <span class="btn-text">Sign In</span>
+                        </a>
+                        <a href="login.html?action=signup" class="btn btn-primary btn-mobile">
+                            <span class="btn-icon">🚀</span>
+                            <span class="btn-text">Join Free</span>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Resources Hero Section -->
+    <section class="resources-hero" id="resources-hero">
+        <div class="container">
+            <div class="resources-hero-content animate-on-scroll">
+                <h1 class="resources-hero-title">Knowledge Hub for Professional Growth</h1>
+                <p class="resources-hero-subtitle">
+                    Access curated learning materials, industry insights, and expert resources 
+                    to accelerate your career development and expand your professional network.
+                </p>
+                <div class="resources-hero-stats">
+                    <div class="resource-stat">
+                        <span class="resource-stat-number" data-count="2500">0</span>
+                        <span class="resource-stat-label">Learning Materials</span>
+                    </div>
+                    <div class="resource-stat">
+                        <span class="resource-stat-number" data-count="850">0</span>
+                        <span class="resource-stat-label">Expert Articles</span>
+                    </div>
+                    <div class="resource-stat">
+                        <span class="resource-stat-number" data-count="120">0</span>
+                        <span class="resource-stat-label">Video Tutorials</span>
+                    </div>
+                </div>
+                <div class="resources-hero-actions">
+                    <a href="#downloads" class="btn btn-primary btn-large">
+                        <span class="btn-icon">📥</span>
+                        <span class="btn-text">Explore Downloads</span>
+                    </a>
+                    <a href="#materials" class="btn btn-outline btn-large">
+                        <span class="btn-icon">📚</span>
+                        <span class="btn-text">Browse Resources</span>
+                    </a>
+                </div>
+            </div>
+            <div class="resources-hero-image animate-on-scroll">
+                <div class="resources-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="Professional learning and knowledge sharing" 
+                         class="resources-hero-img">
+                    <div class="resources-floating-card card-1">
+                        <span class="card-icon">📖</span>
+                        <span class="card-text">Study Guides</span>
+                    </div>
+                    <div class="resources-floating-card card-2">
+                        <span class="card-icon">🎥</span>
+                        <span class="card-text">Video Courses</span>
+                    </div>
+                    <div class="resources-floating-card card-3">
+                        <span class="card-icon">📊</span>
+                        <span class="card-text">Templates</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="resources-hero-gradient"></div>
+    </section>
+
+    <!-- Resources Overview -->
+<section class="resources-overview" id="materials">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">Comprehensive Learning Resources</h2>
+            <p class="section-subtitle">
+                Curated collection of professional development materials, tools, and guides 
+                designed to help you succeed in today's competitive landscape.
+            </p>
+        </div>
+
+        <div class="resources-categories">
+           
+            <div class="resource-category-card animate-on-scroll">
+                <div class="category-icon">📖</div>
+                <h3 class="category-title">Study Materials</h3>
+                <p class="category-description">
+                    Comprehensive guides, ebooks, and study materials for skill development.
+                </p>
+                <ul class="category-features">
+                    <li class="feature-item">Industry Reports</li>
+                    <li class="feature-item">Research Papers</li>
+                    <li class="feature-item">Skill Guides</li>
+                    <li class="feature-item">Case Studies</li>
+                </ul>
+                <a href="#study-materials" class="category-link btn btn-outline">Browse Materials</a>
+            </div>
+
+          
+            <div class="resource-category-card animate-on-scroll">
+                <div class="category-icon">📝</div>
+                <h3 class="category-title">Articles & Blogs</h3>
+                <p class="category-description">
+                    Expert insights, industry analysis, and professional development articles.
+                </p>
+                <ul class="category-features">
+                    <li class="feature-item">Industry Trends</li>
+                    <li class="feature-item">Career Advice</li>
+                    <li class="feature-item">Leadership Insights</li>
+                    <li class="feature-item">Success Stories</li>
+                </ul>
+                <a href="#articles" class="category-link btn btn-outline">Read Articles</a>
+            </div>
+
+            
+            <div class="resource-category-card animate-on-scroll">
+                <div class="category-icon">🎥</div>
+                <h3 class="category-title">Video Resources</h3>
+                <p class="category-description">
+                    Professional tutorials, expert talks, and skill-building video content.
+                </p>
+                <ul class="category-features">
+                    <li class="feature-item">Expert Tutorials</li>
+                    <li class="feature-item">Conference Talks</li>
+                    <li class="feature-item">Skill Workshops</li>
+                    <li class="feature-item">Industry Webinars</li>
+                </ul>
+                <a href="#videos" class="category-link btn btn-outline">Watch Videos</a>
+            </div>
+
+            
+            <div class="resource-category-card animate-on-scroll">
+                <div class="category-icon">📥</div>
+                <h3 class="category-title">Download Center</h3>
+                <p class="category-description">
+                    Ready-to-use templates, checklists, and tools for immediate application.
+                </p>
+                <ul class="category-features">
+                    <li class="feature-item">Business Templates</li>
+                    <li class="feature-item">Checklists</li>
+                    <li class="feature-item">Planning Tools</li>
+                    <li class="feature-item">Productivity Aids</li>
+                </ul>
+                <a href="#downloads" class="category-link btn btn-outline">Download Now</a>
+            </div>
+
+           
+            <div class="resource-category-card animate-on-scroll">
+                <div class="category-icon">🖥️</div>
+                <h3 class="category-title">Software Tools</h3>
+                <p class="category-description">
+                    Curated software and online tools to boost productivity and collaboration.
+                </p>
+                <ul class="category-features">
+                    <li class="feature-item">Project Management</li>
+                    <li class="feature-item">Analytics Tools</li>
+                    <li class="feature-item">Design Platforms</li>
+                    <li class="feature-item">Collaboration Apps</li>
+                </ul>
+                <a href="#software-tools" class="category-link btn btn-outline">Explore Tools</a>
+            </div>
+
+            
+            <div class="resource-category-card animate-on-scroll">
+                <div class="category-icon">🧩</div>
+                <h3 class="category-title">Interactive Learning</h3>
+                <p class="category-description">
+                    Engage in interactive exercises, quizzes, and gamified learning experiences.
+                </p>
+                <ul class="category-features">
+                    <li class="feature-item">Quizzes & Tests</li>
+                    <li class="feature-item">Simulations</li>
+                    <li class="feature-item">Gamified Challenges</li>
+                    <li class="feature-item">Skill Labs</li>
+                </ul>
+                <a href="#interactive-learning" class="category-link btn btn-outline">Start Learning</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Study Materials Section -->
+    <section class="study-materials" id="study-materials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Study Materials & Guides</h2>
+                <p class="section-subtitle">
+                    Access comprehensive study materials and professional guides to enhance your skills.
+                </p>
+            </div>
+
+            <div class="materials-filter animate-on-scroll">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Materials</button>
+                    <button class="filter-btn" data-filter="business">Business</button>
+                    <button class="filter-btn" data-filter="technology">Technology</button>
+                    <button class="filter-btn" data-filter="leadership">Leadership</button>
+                    <button class="filter-btn" data-filter="career">Career Development</button>
+                </div>
+            </div>
+
+            <div class="materials-grid">
+                <div class="material-card animate-on-scroll" data-category="business">
+                    <div class="material-badge">Business</div>
+                    <div class="material-header">
+                        <div class="material-icon">📊</div>
+                        <h3 class="material-title">Digital Transformation Guide 2024</h3>
+                    </div>
+                    <div class="material-content">
+                        <p class="material-description">
+                            Comprehensive guide to digital transformation strategies for modern businesses.
+                        </p>
+                        <div class="material-meta">
+                            <span class="meta-item">📄 48 Pages</span>
+                            <span class="meta-item">⭐ 4.8/5 Rating</span>
+                            <span class="meta-item">🕐 Updated: Nov 2024</span>
+                        </div>
+                        <div class="material-actions">
+                            <button class="btn btn-outline btn-small preview-btn">Preview</button>
+                            <button class="btn btn-primary btn-small download-btn">Download</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card animate-on-scroll" data-category="technology">
+                    <div class="material-badge">Technology</div>
+                    <div class="material-header">
+                        <div class="material-icon">🤖</div>
+                        <h3 class="material-title">AI Integration Handbook</h3>
+                    </div>
+                    <div class="material-content">
+                        <p class="material-description">
+                            Practical guide to implementing AI solutions in business operations.
+                        </p>
+                        <div class="material-meta">
+                            <span class="meta-item">📄 64 Pages</span>
+                            <span class="meta-item">⭐ 4.9/5 Rating</span>
+                            <span class="meta-item">🕐 Updated: Oct 2024</span>
+                        </div>
+                        <div class="material-actions">
+                            <button class="btn btn-outline btn-small preview-btn">Preview</button>
+                            <button class="btn btn-primary btn-small download-btn">Download</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card animate-on-scroll" data-category="leadership">
+                    <div class="material-badge">Leadership</div>
+                    <div class="material-header">
+                        <div class="material-icon">👥</div>
+                        <h3 class="material-title">Remote Team Management Guide</h3>
+                    </div>
+                    <div class="material-content">
+                        <p class="material-description">
+                            Strategies for leading and managing remote teams effectively.
+                        </p>
+                        <div class="material-meta">
+                            <span class="meta-item">📄 56 Pages</span>
+                            <span class="meta-item">⭐ 4.7/5 Rating</span>
+                            <span class="meta-item">🕐 Updated: Sep 2024</span>
+                        </div>
+                        <div class="material-actions">
+                            <button class="btn btn-outline btn-small preview-btn">Preview</button>
+                            <button class="btn btn-primary btn-small download-btn">Download</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card animate-on-scroll" data-category="career">
+                    <div class="material-badge">Career Development</div>
+                    <div class="material-header">
+                        <div class="material-icon">💼</div>
+                        <h3 class="material-title">Career Advancement Playbook</h3>
+                    </div>
+                    <div class="material-content">
+                        <p class="material-description">
+                            Step-by-step guide to planning and executing your career growth strategy.
+                        </p>
+                        <div class="material-meta">
+                            <span class="meta-item">📄 72 Pages</span>
+                            <span class="meta-item">⭐ 4.8/5 Rating</span>
+                            <span class="meta-item">🕐 Updated: Aug 2024</span>
+                        </div>
+                        <div class="material-actions">
+                            <button class="btn btn-outline btn-small preview-btn">Preview</button>
+                            <button class="btn btn-primary btn-small download-btn">Download</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card animate-on-scroll" data-category="business">
+                    <div class="material-badge">Business</div>
+                    <div class="material-header">
+                        <div class="material-icon">📈</div>
+                        <h3 class="material-title">Startup Funding Strategies</h3>
+                    </div>
+                    <div class="material-content">
+                        <p class="material-description">
+                            Comprehensive guide to securing funding for startups and early-stage companies.
+                        </p>
+                        <div class="material-meta">
+                            <span class="meta-item">📄 52 Pages</span>
+                            <span class="meta-item">⭐ 4.6/5 Rating</span>
+                            <span class="meta-item">🕐 Updated: Jul 2024</span>
+                        </div>
+                        <div class="material-actions">
+                            <button class="btn btn-outline btn-small preview-btn">Preview</button>
+                            <button class="btn btn-primary btn-small download-btn">Download</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="material-card animate-on-scroll" data-category="technology">
+                    <div class="material-badge">Technology</div>
+                    <div class="material-header">
+                        <div class="material-icon">🔒</div>
+                        <h3 class="material-title">Cybersecurity Best Practices</h3>
+                    </div>
+                    <div class="material-content">
+                        <p class="material-description">
+                            Essential cybersecurity practices for businesses of all sizes.
+                        </p>
+                        <div class="material-meta">
+                            <span class="meta-item">📄 60 Pages</span>
+                            <span class="meta-item">⭐ 4.9/5 Rating</span>
+                            <span class="meta-item">🕐 Updated: Jun 2024</span>
+                        </div>
+                        <div class="material-actions">
+                            <button class="btn btn-outline btn-small preview-btn">Preview</button>
+                            <button class="btn btn-primary btn-small download-btn">Download</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="materials-cta animate-on-scroll">
+                <a href="#all-materials" class="btn btn-secondary">View All Materials</a>
+                <a href="login.html?action=signup" class="btn btn-primary">Upload Your Resource</a>
+            </div>
+        </div>
+    </section>
+
+    
+   <!-- Articles & Blogs Section -->
+<section class="articles-blogs" id="articles">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">Featured Articles & Blogs</h2>
+            <p class="section-subtitle">
+                Latest insights and expert opinions from industry leaders and professionals.
+            </p>
+        </div>
+
+        <div class="articles-grid">
+            <!-- Article 1 -->
+            <article class="article-card featured animate-on-scroll">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Future of remote work">
+                    <div class="article-badge">Featured</div>
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">
+                        <span class="meta-category">Leadership</span>
+                        <span class="meta-date">Nov 15, 2024</span>
+                    </div>
+                    <h3 class="article-title">The Future of Hybrid Work Models</h3>
+                    <p class="article-excerpt">
+                        Exploring how companies are adapting to permanent hybrid work environments 
+                        and what it means for team collaboration and productivity.
+                    </p>
+                    <div class="article-author">
+                        <div class="author-info">
+                            <span class="author-name">Dr. Sarah Williams</span>
+                            <span class="author-title">Organizational Psychologist</span>
+                        </div>
+                    </div>
+                    <a href="#" class="article-link btn btn-outline">Read Full Article</a>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article class="article-card animate-on-scroll">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="AI in business">
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">
+                        <span class="meta-category">Technology</span>
+                        <span class="meta-date">Nov 10, 2024</span>
+                    </div>
+                    <h3 class="article-title">Practical AI Applications for Small Businesses</h3>
+                    <p class="article-excerpt">
+                        How small and medium businesses can leverage AI tools without massive investments.
+                    </p>
+                    <div class="article-author">
+                        <div class="author-info">
+                            <span class="author-name">Michael Chen</span>
+                            <span class="author-title">AI Strategy Consultant</span>
+                        </div>
+                    </div>
+                    <a href="#" class="article-link btn btn-outline">Read Article</a>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article class="article-card animate-on-scroll">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1542744173-05336fcc7ad4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Career growth">
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">
+                        <span class="meta-category">Career</span>
+                        <span class="meta-date">Nov 5, 2024</span>
+                    </div>
+                    <h3 class="article-title">Building a Personal Brand in the Digital Age</h3>
+                    <p class="article-excerpt">
+                        Essential strategies for establishing and growing your professional 
+                        presence online.
+                    </p>
+                    <div class="article-author">
+                        <div class="author-info">
+                            <span class="author-name">Alex Morgan</span>
+                            <span class="author-title">Digital Marketing Expert</span>
+                        </div>
+                    </div>
+                    <a href="#" class="article-link btn btn-outline">Read Article</a>
+                </div>
+            </article>
+
+            <!-- Article 4 -->
+            <article class="article-card animate-on-scroll">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Sustainability">
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">
+                        <span class="meta-category">Sustainability</span>
+                        <span class="meta-date">Oct 28, 2024</span>
+                    </div>
+                    <h3 class="article-title">Sustainable Business Practices That Drive Profit</h3>
+                    <p class="article-excerpt">
+                        How environmentally conscious practices can lead to better financial 
+                        performance and market positioning.
+                    </p>
+                    <div class="article-author">
+                        <div class="author-info">
+                            <span class="author-name">Dr. Emma Rodriguez</span>
+                            <span class="author-title">Sustainability Consultant</span>
+                        </div>
+                    </div>
+                    <a href="#" class="article-link btn btn-outline">Read Article</a>
+                </div>
+            </article>
+
+            <!-- Article 5 -->
+            <article class="article-card animate-on-scroll">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1581091012184-8e2f0db6f0d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Entrepreneurship">
+                </div>
+                <div class="article-content">
+                    <div class="article-meta">
+                        <span class="meta-category">Entrepreneurship</span>
+                        <span class="meta-date">Oct 20, 2024</span>
+                    </div>
+                    <h3 class="article-title">Top 10 Startup Lessons from Successful Entrepreneurs</h3>
+                    <p class="article-excerpt">
+                        Key takeaways and strategies from leading entrepreneurs to inspire your next venture.
+                    </p>
+                    <div class="article-author">
+                        <div class="author-info">
+                            <span class="author-name">Liam Thompson</span>
+                            <span class="author-title">Startup Mentor</span>
+                        </div>
+                    </div>
+                    <a href="#" class="article-link btn btn-outline">Read Article</a>
+                </div>
+            </article>
+        </div>
+
+        <div class="articles-cta animate-on-scroll">
+            <a href="#all-articles" class="btn btn-secondary">Browse All Articles</a>
+            <a href="login.html?action=signup" class="btn btn-primary">Contribute Article</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Video Resources Section -->
+<section class="video-resources" id="videos">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">Video Tutorials & Expert Talks</h2>
+            <p class="section-subtitle">
+                Learn from industry experts through our curated collection of video content.
+            </p>
+        </div>
+
+        <div class="videos-grid">
+            <!-- Card 1 -->
+            <div class="video-card animate-on-scroll">
+                <div class="video-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Leadership video">
+                    <div class="video-play-btn">▶</div>
+                    <div class="video-duration">45:22</div>
+                </div>
+                <div class="video-content">
+                    <h3 class="video-title">Effective Leadership in Times of Change</h3>
+                    <p class="video-description">
+                        Learn how to lead teams through organizational transitions and maintain 
+                        productivity during uncertain times.
+                    </p>
+                    <div class="video-meta">
+                        <span class="meta-item">👤 Dr. Sarah Williams</span>
+                        <span class="meta-item">📅 Nov 2024</span>
+                        <span class="meta-item">👁️ 2.5K Views</span>
+                    </div>
+                    <a href="#" class="video-link btn btn-outline">Watch Now</a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="video-card animate-on-scroll">
+                <div class="video-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Negotiation skills">
+                    <div class="video-play-btn">▶</div>
+                    <div class="video-duration">38:15</div>
+                </div>
+                <div class="video-content">
+                    <h3 class="video-title">Mastering Negotiation Skills</h3>
+                    <p class="video-description">
+                        Advanced techniques for successful negotiations in business and 
+                        professional settings.
+                    </p>
+                    <div class="video-meta">
+                        <span class="meta-item">👤 James Wilson</span>
+                        <span class="meta-item">📅 Oct 2024</span>
+                        <span class="meta-item">👁️ 1.8K Views</span>
+                    </div>
+                    <a href="#" class="video-link btn btn-outline">Watch Now</a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="video-card animate-on-scroll">
+                <div class="video-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Data analysis">
+                    <div class="video-play-btn">▶</div>
+                    <div class="video-duration">52:30</div>
+                </div>
+                <div class="video-content">
+                    <h3 class="video-title">Data-Driven Decision Making</h3>
+                    <p class="video-description">
+                        How to leverage data analytics for strategic business decisions 
+                        and improved outcomes.
+                    </p>
+                    <div class="video-meta">
+                        <span class="meta-item">👤 Maria Gonzalez</span>
+                        <span class="meta-item">📅 Sep 2024</span>
+                        <span class="meta-item">👁️ 3.2K Views</span>
+                    </div>
+                    <a href="#" class="video-link btn btn-outline">Watch Now</a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="video-card animate-on-scroll">
+                <div class="video-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Public speaking">
+                    <div class="video-play-btn">▶</div>
+                    <div class="video-duration">41:18</div>
+                </div>
+                <div class="video-content">
+                    <h3 class="video-title">Public Speaking Excellence</h3>
+                    <p class="video-description">
+                        Techniques for delivering impactful presentations and engaging 
+                        audiences effectively.
+                    </p>
+                    <div class="video-meta">
+                        <span class="meta-item">👤 Robert Chen</span>
+                        <span class="meta-item">📅 Aug 2024</span>
+                        <span class="meta-item">👁️ 2.1K Views</span>
+                    </div>
+                    <a href="#" class="video-link btn btn-outline">Watch Now</a>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="video-card animate-on-scroll">
+                <div class="video-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1605902711622-cfb43c4438c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Time management">
+                    <div class="video-play-btn">▶</div>
+                    <div class="video-duration">35:45</div>
+                </div>
+                <div class="video-content">
+                    <h3 class="video-title">Time Management Strategies</h3>
+                    <p class="video-description">
+                        Tips and techniques to increase productivity and manage your time efficiently.
+                    </p>
+                    <div class="video-meta">
+                        <span class="meta-item">👤 Linda Thompson</span>
+                        <span class="meta-item">📅 Jul 2024</span>
+                        <span class="meta-item">👁️ 1.9K Views</span>
+                    </div>
+                    <a href="#" class="video-link btn btn-outline">Watch Now</a>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="video-card animate-on-scroll">
+                <div class="video-thumbnail">
+                    <img src="https://images.unsplash.com/photo-1618071321523-66c8dfd07e88?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Entrepreneurship">
+                    <div class="video-play-btn">▶</div>
+                    <div class="video-duration">50:10</div>
+                </div>
+                <div class="video-content">
+                    <h3 class="video-title">Entrepreneurship 101</h3>
+                    <p class="video-description">
+                        Learn the fundamentals of starting and running a successful business.
+                    </p>
+                    <div class="video-meta">
+                        <span class="meta-item">👤 Kevin Patel</span>
+                        <span class="meta-item">📅 Jun 2024</span>
+                        <span class="meta-item">👁️ 2.7K Views</span>
+                    </div>
+                    <a href="#" class="video-link btn btn-outline">Watch Now</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="videos-cta animate-on-scroll">
+            <a href="#all-videos" class="btn btn-secondary">View Video Library</a>
+            <a href="login.html?action=signup" class="btn btn-primary">Submit Your Video</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Download Center -->
+    <section class="download-center" id="downloads">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Download Center</h2>
+                <p class="section-subtitle">
+                    Access ready-to-use templates, tools, and resources for immediate application.
+                </p>
+            </div>
+
+            <div class="downloads-grid">
+                <div class="download-card animate-on-scroll">
+                    <div class="download-icon">📋</div>
+                    <div class="download-content">
+                        <h3 class="download-title">Business Plan Template</h3>
+                        <p class="download-description">
+                            Comprehensive business plan template with financial projections.
+                        </p>
+                        <div class="download-info">
+                            <span class="info-item">📄 .DOCX Format</span>
+                            <span class="info-item">📏 15 Pages</span>
+                            <span class="info-item">⭐ 4.8/5</span>
+                        </div>
+                        <button class="download-btn btn btn-primary">
+                            <span class="btn-icon">📥</span>
+                            <span class="btn-text">Download</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="download-card animate-on-scroll">
+                    <div class="download-icon">📅</div>
+                    <div class="download-content">
+                        <h3 class="download-title">Project Management Kit</h3>
+                        <p class="download-description">
+                            Complete set of templates for project planning and tracking.
+                        </p>
+                        <div class="download-info">
+                            <span class="info-item">📄 .XLSX Format</span>
+                            <span class="info-item">📏 8 Templates</span>
+                            <span class="info-item">⭐ 4.9/5</span>
+                        </div>
+                        <button class="download-btn btn btn-primary">
+                            <span class="btn-icon">📥</span>
+                            <span class="btn-text">Download</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="download-card animate-on-scroll">
+                    <div class="download-icon">📊</div>
+                    <div class="download-content">
+                        <h3 class="download-title">Analytics Dashboard</h3>
+                        <p class="download-description">
+                            Excel dashboard template for business performance tracking.
+                        </p>
+                        <div class="download-info">
+                            <span class="info-item">📄 .XLSX Format</span>
+                            <span class="info-item">📏 10 Sheets</span>
+                            <span class="info-item">⭐ 4.7/5</span>
+                        </div>
+                        <button class="download-btn btn btn-primary">
+                            <span class="btn-icon">📥</span>
+                            <span class="btn-text">Download</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="download-card animate-on-scroll">
+                    <div class="download-icon">📝</div>
+                    <div class="download-content">
+                        <h3 class="download-title">Resume & Cover Letter Pack</h3>
+                        <p class="download-description">
+                            Professional templates for resumes, cover letters, and portfolios.
+                        </p>
+                        <div class="download-info">
+                            <span class="info-item">📄 .DOCX Format</span>
+                            <span class="info-item">📏 12 Templates</span>
+                            <span class="info-item">⭐ 4.8/5</span>
+                        </div>
+                        <button class="download-btn btn btn-primary">
+                            <span class="btn-icon">📥</span>
+                            <span class="btn-text">Download</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="download-card animate-on-scroll">
+                    <div class="download-icon">🎯</div>
+                    <div class="download-content">
+                        <h3 class="download-title">Goal Setting Worksheet</h3>
+                        <p class="download-description">
+                            Structured worksheet for setting and tracking professional goals.
+                        </p>
+                        <div class="download-info">
+                            <span class="info-item">📄 .PDF Format</span>
+                            <span class="info-item">📏 6 Pages</span>
+                            <span class="info-item">⭐ 4.6/5</span>
+                        </div>
+                        <button class="download-btn btn btn-primary">
+                            <span class="btn-icon">📥</span>
+                            <span class="btn-text">Download</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="download-card animate-on-scroll">
+                    <div class="download-icon">💼</div>
+                    <div class="download-content">
+                        <h3 class="download-title">Meeting Productivity Kit</h3>
+                        <p class="download-description">
+                            Templates for meeting agendas, minutes, and action items.
+                        </p>
+                        <div class="download-info">
+                            <span class="info-item">📄 .DOCX Format</span>
+                            <span class="info-item">📏 7 Templates</span>
+                            <span class="info-item">⭐ 4.7/5</span>
+                        </div>
+                        <button class="download-btn btn btn-primary">
+                            <span class="btn-icon">📥</span>
+                            <span class="btn-text">Download</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="downloads-cta animate-on-scroll">
+                <p class="cta-text">
+                    Access all premium resources with a Professional or Enterprise membership.
+                </p>
+                <a href="services.html#plans" class="btn btn-primary">Upgrade Membership</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources CTA -->
+    <section class="resources-cta">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2 class="cta-title">Unlock Full Access to Premium Resources</h2>
+                <p class="cta-description">
+                    Join thousands of professionals who are already leveraging InterConnectPro's 
+                    comprehensive resource library to accelerate their learning and career growth.
+                </p>
+                <div class="cta-actions">
+                    <a href="login.html?action=signup" class="btn btn-primary btn-large">
+                        <span class="btn-icon">🚀</span>
+                        <span class="btn-text">Start Free Trial</span>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline btn-large">
+                        <span class="btn-icon">📞</span>
+                        <span class="btn-text">Request Demo</span>
+                    </a>
+                </div>
+                <p class="cta-note">No credit card required • 14-day free trial • Cancel anytime</p>
+            </div>
+        </div>
+        <div class="cta-gradient"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-mark footer-logo-mark">
+                            <div class="network-node node-1"></div>
+                            <div class="network-node node-2"></div>
+                            <div class="network-node node-3"></div>
+                        </div>
+                        <span class="footer-logo-text">Inter<span class="logo-highlight">Connect</span><span class="logo-pro">Pro</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering professionals worldwide with premium networking tools, mentorship, and career growth resources.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Platform</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#study-materials">Study Materials</a></li>
+                        <li><a href="#articles">Articles & Blogs</a></li>
+                        <li><a href="#videos">Video Tutorials</a></li>
+                        <li><a href="#downloads">Download Center</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>📍 123 Business Ave, Suite 100</li>
+                        <li>📧 support@interconnectpro.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>🕒 Mon-Fri 9AM-6PM EST</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 InterConnectPro. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="resources.js"></script>
+</body>
+</html>

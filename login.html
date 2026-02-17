@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | InterConnectPro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <!-- Background Animated Shapes -->
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle-container">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+            <span class="toggle-icon sun">☀️</span>
+            <span class="toggle-icon moon">🌙</span>
+            <span class="toggle-slider"></span>
+        </button>
+    </div>
+
+    <!-- Demo Credentials Panel -->
+    <div class="demo-credentials-container" id="demoCredentialsContainer">
+        <button class="demo-toggle" id="demoToggle" aria-label="Toggle demo credentials">
+            <span class="demo-icon">🔑</span>
+            <span class="demo-text">Demo Credentials</span>
+            <span class="demo-arrow">▼</span>
+        </button>
+        
+        <div class="demo-panel" id="demoPanel">
+            <h3 class="demo-title">Demo Login Details</h3>
+            <div class="credential-group">
+                <div class="credential-item">
+                    <span class="credential-label">Email:</span>
+                    <div class="credential-value">
+                        <code>admin@interconnectpro.com</code>
+                        <button class="copy-btn" data-value="admin@interconnectpro.com">
+                            <span class="copy-icon">📋</span>
+                            <span class="copy-text">Copy</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="credential-item">
+                    <span class="credential-label">Password:</span>
+                    <div class="credential-value">
+                        <code>Admin@123</code>
+                        <button class="copy-btn" data-value="Admin@123">
+                            <span class="copy-icon">📋</span>
+                            <span class="copy-text">Copy</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <button class="auto-fill-btn" id="autoFillBtn">Auto Fill Credentials</button>
+            <p class="demo-note">Use these credentials for demonstration purposes only.</p>
+        </div>
+    </div>
+
+    <!-- Main Login Container -->
+    <main class="login-container">
+        <!-- Login Card -->
+        <div class="login-card" id="loginCard">
+            <!-- Logo & Brand -->
+            <div class="brand-section">
+                <div class="logo-container">
+                    <div class="logo-animation">
+                        <div class="logo-circle circle-1"></div>
+                        <div class="logo-circle circle-2"></div>
+                        <div class="logo-circle circle-3"></div>
+                        <div class="logo-line line-1"></div>
+                        <div class="logo-line line-2"></div>
+                        <div class="logo-line line-3"></div>
+                    </div>
+                </div>
+                <h1 class="brand-name">
+                    Inter<span class="brand-highlight">Connect</span><span class="brand-pro">Pro</span>
+                </h1>
+                <p class="brand-tagline">Professional Network Platform</p>
+            </div>
+
+            <!-- Welcome Section -->
+            <div class="welcome-section">
+                <h2 class="welcome-title">Welcome Back 👋</h2>
+                <p class="welcome-subtitle">Sign in to your account to continue</p>
+            </div>
+
+            <!-- Login Form -->
+            <form class="login-form" id="loginForm" novalidate>
+                <!-- Email Input -->
+                <div class="form-group">
+                    <label for="email" class="form-label">
+                        <span class="label-icon">📧</span>
+                        Email Address
+                    </label>
+                    <div class="input-container">
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            class="form-input" 
+                            placeholder="Enter your email address"
+                            required
+                            autocomplete="email"
+                        >
+                        <span class="input-icon">✉️</span>
+                        <div class="input-focus-line"></div>
+                    </div>
+                    <div class="error-message" id="emailError"></div>
+                </div>
+
+                <!-- Password Input -->
+                <div class="form-group">
+                    <div class="label-row">
+                        <label for="password" class="form-label">
+                            <span class="label-icon">🔒</span>
+                            Password
+                        </label>
+                        <a href="#forgot-password" class="forgot-link">Forgot Password?</a>
+                    </div>
+                    <div class="input-container">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            class="form-input" 
+                            placeholder="Enter your password"
+                            required
+                            autocomplete="current-password"
+                        >
+                        <span class="input-icon">🔑</span>
+                        <button type="button" class="toggle-password" id="togglePassword" aria-label="Toggle password visibility">
+                            <span class="eye-icon">👁️</span>
+                        </button>
+                        <div class="input-focus-line"></div>
+                    </div>
+                    <div class="error-message" id="passwordError"></div>
+                </div>
+
+                <!-- Remember Me & Submit -->
+                <div class="form-options">
+                    <label class="checkbox-container">
+                        <input type="checkbox" id="rememberMe" name="rememberMe">
+                        <span class="checkmark"></span>
+                        <span class="checkbox-label">Remember me for 30 days</span>
+                    </label>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <span class="btn-text">Sign In</span>
+                    <span class="btn-loader" id="btnLoader">
+                        <span class="loader-dot"></span>
+                        <span class="loader-dot"></span>
+                        <span class="loader-dot"></span>
+                    </span>
+                    <span class="btn-success" id="btnSuccess">✓</span>
+                </button>
+            </form>
+
+            <!-- Divider -->
+            <div class="divider">
+                <span class="divider-line"></span>
+                <span class="divider-text">Or continue with</span>
+                <span class="divider-line"></span>
+            </div>
+
+            <!-- Social Login -->
+            <div class="social-login">
+                <button type="button" class="social-btn google-btn" aria-label="Sign in with Google">
+                    <span class="social-icon">G</span>
+                    <span class="social-text">Google</span>
+                </button>
+                <button type="button" class="social-btn linkedin-btn" aria-label="Sign in with LinkedIn">
+                    <span class="social-icon">in</span>
+                    <span class="social-text">LinkedIn</span>
+                </button>
+            </div>
+
+            <!-- Sign Up Link -->
+            <div class="signup-section">
+                <p class="signup-text">
+                    Don't have an account? 
+                    <a href="#signup" class="signup-link">Sign up for free</a>
+                </p>
+            </div>
+
+            <!-- Security Note -->
+            <div class="security-note">
+                <span class="security-icon">🔐</span>
+                <span class="security-text">Your data is securely encrypted</span>
+            </div>
+        </div>
+
+        <!-- Illustration/Info Panel -->
+        <div class="info-panel" id="infoPanel">
+            <div class="info-content">
+                <h3 class="info-title">Join 50,000+ Professionals</h3>
+                <ul class="features-list">
+                    <li class="feature-item">
+                        <span class="feature-icon">🤝</span>
+                        <span class="feature-text">Connect with industry leaders</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">🚀</span>
+                        <span class="feature-text">Accelerate your career growth</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">📚</span>
+                        <span class="feature-text">Access premium resources</span>
+                    </li>
+                    <li class="feature-item">
+                        <span class="feature-icon">🎯</span>
+                        <span class="feature-text">Personalized mentorship</span>
+                    </li>
+                </ul>
+                
+                <div class="stats-container">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Members</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">120+</span>
+                        <span class="stat-label">Countries</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">98%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                </div>
+
+                <div class="testimonial">
+                    <p class="testimonial-text">
+                        "InterConnectPro transformed my professional network. Within 3 months, I connected with mentors who helped me land my dream job."
+                    </p>
+                    <div class="testimonial-author">
+                        <span class="author-name">Sarah Johnson</span>
+                        <span class="author-role">Senior Product Manager</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Success Overlay -->
+    <div class="success-overlay" id="successOverlay">
+        <div class="success-content">
+            <!-- Success Animation -->
+            <div class="success-animation">
+                <div class="checkmark-circle">
+                    <div class="circle-background"></div>
+                    <div class="circle-progress" id="circleProgress"></div>
+                    <div class="checkmark-stem"></div>
+                    <div class="checkmark-kick"></div>
+                </div>
+            </div>
+
+            <!-- Success Message -->
+            <div class="success-message">
+                <h2 class="success-title">Login Successful!</h2>
+                <p class="success-subtitle">Redirecting to your dashboard...</p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+
+            <!-- Loading Text -->
+            <div class="loading-text">
+                <span class="loading-dots">
+                    <span class="dot">.</span>
+                    <span class="dot">.</span>
+                    <span class="dot">.</span>
+                </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Toast -->
+    <div class="error-toast" id="errorToast">
+        <div class="toast-content">
+            <span class="toast-icon">⚠️</span>
+            <span class="toast-message" id="toastMessage"></span>
+        </div>
+        <button class="toast-close" id="toastClose">×</button>
+    </div>
+
+    <!-- Scripts -->
+    <script src="login.js"></script>
+</body>
+</html>

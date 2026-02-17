@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | InterConnectPro - Professional Networking Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <!-- Theme Toggle -->
+    <div class="theme-toggle">
+        <button id="themeToggle" aria-label="Toggle dark/light mode">
+            <span class="sun-icon">☀️</span>
+            <span class="moon-icon">🌙</span>
+            <span class="toggle-slider"></span>
+        </button>
+    </div>
+
+    <!-- Premium Navigation -->
+    <header class="header services-header" id="main-header">
+        <div class="container">
+            <nav class="navbar premium-navbar">
+                <!-- Logo with CSS-based network symbol -->
+                <a href="index.html" class="logo premium-logo">
+                    <div class="logo-mark" aria-label="InterConnectPro Logo">
+                        <div class="network-node node-1"></div>
+                        <div class="network-node node-2"></div>
+                        <div class="network-node node-3"></div>
+                        <div class="network-connection connection-1"></div>
+                        <div class="network-connection connection-2"></div>
+                        <div class="network-connection connection-3"></div>
+                    </div>
+                    <span class="logo-text premium-logo-text">
+                        Inter<span class="logo-highlight">Connect</span><span class="logo-pro">Pro</span>
+                    </span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <ul class="nav-menu premium-nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">Home</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">About</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="services.html" class="nav-link premium-nav-link active">
+                            <span class="nav-link-text">Services</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">Resources</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+
+                     </li>
+    <li class="nav-item">
+        <a href="dashboard.html" class="nav-link premium-nav-link">
+            <span class="nav-link-text">Dashboard</span>
+            <span class="nav-link-indicator"></span>
+        </a>
+    </li> 
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link premium-nav-link">
+                            <span class="nav-link-text">Contact</span>
+                            <span class="nav-link-indicator"></span>
+                        </a>
+                    </li>
+                    
+                    <!-- CTA Buttons -->
+                  <li class="nav-item premium-nav-cta">
+    <div class="nav-cta-group">
+        <a href="login.html" class="btn btn-secondary btn-nav">
+            <span class="btn-icon">→</span>
+            <span class="btn-text">Sign In</span>
+        </a>
+    </div>
+</li>
+
+                <!-- Mobile Menu Button -->
+                <button class="hamburger premium-hamburger" id="premium-hamburger" 
+                        aria-label="Toggle menu" 
+                        aria-expanded="false"
+                        aria-controls="premium-mobile-nav">
+                    <span class="hamburger-line line-1"></span>
+                    <span class="hamburger-line line-2"></span>
+                    <span class="hamburger-line line-3"></span>
+                    <span class="hamburger-circle"></span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+        <div class="mobile-nav premium-mobile-nav" id="premium-mobile-nav">
+            <div class="mobile-nav-header">
+                <div class="mobile-logo">
+                    <div class="logo-mark mobile-logo-mark">
+                        <div class="network-node node-1"></div>
+                        <div class="network-node node-2"></div>
+                        <div class="network-node node-3"></div>
+                    </div>
+                    <span class="mobile-logo-text">InterConnectPro</span>
+                </div>
+                <button class="mobile-close-btn" id="mobile-close-btn" aria-label="Close menu">
+                    <span class="close-icon"></span>
+                </button>
+            </div>
+            
+            <ul class="mobile-menu premium-mobile-menu">
+                <li class="mobile-item">
+                    <a href="index.html" class="mobile-link">
+                        <span class="mobile-link-icon">🏠</span>
+                        <span class="mobile-link-text">Home</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="about.html" class="mobile-link">
+                        <span class="mobile-link-icon">ℹ️</span>
+                        <span class="mobile-link-text">About</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="services.html" class="mobile-link active">
+                        <span class="mobile-link-icon">🛠️</span>
+                        <span class="mobile-link-text">Services</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="resources.html" class="mobile-link">
+                        <span class="mobile-link-icon">📚</span>
+                        <span class="mobile-link-text">Resources</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                <li class="mobile-item">
+                    <a href="contact.html" class="mobile-link">
+                        <span class="mobile-link-icon">📞</span>
+                        <span class="mobile-link-text">Contact</span>
+                        <span class="mobile-link-arrow">→</span>
+                    </a>
+                </li>
+                
+                <!-- Mobile CTA -->
+                <li class="mobile-cta">
+                    <div class="mobile-cta-group">
+                        <a href="login.html" class="btn btn-secondary btn-mobile">
+                            <span class="btn-icon">→</span>
+                            <span class="btn-text">Sign In</span>
+                        </a>
+                        <a href="login.html?action=signup" class="btn btn-primary btn-mobile">
+                            <span class="btn-icon">🚀</span>
+                            <span class="btn-text">Join Free</span>
+                        </a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Services Hero Section -->
+    <section class="services-hero" id="services-hero">
+        <div class="container">
+            <div class="services-hero-content animate-on-scroll">
+                <h1 class="services-hero-title">Professional Services That Connect & Grow</h1>
+                <p class="services-hero-subtitle">
+                    Access premium networking tools, mentorship programs, and career-building resources 
+                    designed to accelerate your professional journey.
+                </p>
+                <div class="services-hero-stats">
+                    <div class="service-stat">
+                        <span class="service-stat-number" data-count="95">0</span>
+                        <span class="service-stat-label">Member Satisfaction</span>
+                    </div>
+                    <div class="service-stat">
+                        <span class="service-stat-number" data-count="5000">0</span>
+                        <span class="service-stat-label">Active Mentorships</span>
+                    </div>
+                    <div class="service-stat">
+                        <span class="service-stat-number" data-count="250">0</span>
+                        <span class="service-stat-label">Monthly Events</span>
+                    </div>
+                </div>
+                <div class="services-hero-actions">
+                    <a href="#plans" class="btn btn-primary btn-large">
+                        <span class="btn-icon">🚀</span>
+                        <span class="btn-text">Explore Premium Plans</span>
+                    </a>
+                    <a href="#features" class="btn btn-outline btn-large">
+                        <span class="btn-icon">✨</span>
+                        <span class="btn-text">View All Features</span>
+                    </a>
+                </div>
+            </div>
+            <div class="services-hero-image animate-on-scroll">
+                <div class="services-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                         alt="Professional networking and collaboration" 
+                         class="services-hero-img">
+                    <div class="services-floating-card card-1">
+                        <span class="card-icon">🤝</span>
+                        <span class="card-text">Smart Networking</span>
+                    </div>
+                    <div class="services-floating-card card-2">
+                        <span class="card-icon">🎯</span>
+                        <span class="card-text">Career Growth</span>
+                    </div>
+                    <div class="services-floating-card card-3">
+                        <span class="card-icon">💼</span>
+                        <span class="card-text">Job Matching</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="services-hero-gradient"></div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-overview" id="features">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Comprehensive Professional Services</h2>
+                <p class="section-subtitle">
+                    From networking to career advancement, we provide everything you need to succeed 
+                    in today's interconnected professional world.
+                </p>
+            </div>
+
+            <div class="services-categories">
+                <div class="category-card animate-on-scroll">
+                    <div class="category-icon">🌐</div>
+                    <h3 class="category-title">Networking Solutions</h3>
+                    <p class="category-description">
+                        Connect with professionals across industries through smart matching and curated events.
+                    </p>
+                    <ul class="category-features">
+                        <li class="feature-item">AI-Powered Matching</li>
+                        <li class="feature-item">Industry Groups</li>
+                        <li class="feature-item">Virtual Meetups</li>
+                        <li class="feature-item">Global Connections</li>
+                    </ul>
+                </div>
+
+                <div class="category-card animate-on-scroll">
+                    <div class="category-icon">🎓</div>
+                    <h3 class="category-title">Learning & Development</h3>
+                    <p class="category-description">
+                        Access exclusive courses, workshops, and certifications to enhance your skills.
+                    </p>
+                    <ul class="category-features">
+                        <li class="feature-item">Expert-Led Workshops</li>
+                        <li class="feature-item">Certification Programs</li>
+                        <li class="feature-item">Skill Assessments</li>
+                        <li class="feature-item">Learning Paths</li>
+                    </ul>
+                </div>
+
+                <div class="category-card animate-on-scroll">
+                    <div class="category-icon">🚀</div>
+                    <h3 class="category-title">Career Advancement</h3>
+                    <p class="category-description">
+                        Tools and resources to accelerate your career growth and professional development.
+                    </p>
+                    <ul class="category-features">
+                        <li class="feature-item">Career Coaching</li>
+                        <li class="feature-item">Resume Optimization</li>
+                        <li class="feature-item">Interview Preparation</li>
+                        <li class="feature-item">Job Matching</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discussion Forums -->
+<section class="discussion-forums">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="forums-header animate-on-scroll">
+            <h2 class="forums-title">Discussion Forums & Communities</h2>
+            <p class="forums-subtitle">
+                Join specialized communities where professionals share insights, ask questions, and collaborate.
+            </p>
+        </div>
+
+        <!-- Forums Grid -->
+        <div class="forums-grid">
+            <!-- Forum Card 1 -->
+            <div class="forum-card animate-on-scroll">
+                <div class="forum-header">
+                    <div class="forum-icon">💻</div>
+                    <h3 class="forum-title">Technology & Innovation</h3>
+                </div>
+                <div class="forum-content">
+                    <p class="forum-description">
+                        Discuss emerging technologies, programming, AI, and digital transformation trends.
+                    </p>
+                    <div class="forum-stats">
+                        <span class="stat-item">👥 15K+ Members</span>
+                        <span class="stat-item">💬 2.5K+ Discussions</span>
+                    </div>
+                    <a href="#" class="forum-link btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <!-- Forum Card 2 -->
+            <div class="forum-card animate-on-scroll">
+                <div class="forum-header">
+                    <div class="forum-icon">📈</div>
+                    <h3 class="forum-title">Business & Entrepreneurship</h3>
+                </div>
+                <div class="forum-content">
+                    <p class="forum-description">
+                        Connect with entrepreneurs, investors, and business leaders worldwide.
+                    </p>
+                    <div class="forum-stats">
+                        <span class="stat-item">👥 12K+ Members</span>
+                        <span class="stat-item">💬 1.8K+ Discussions</span>
+                    </div>
+                    <a href="#" class="forum-link btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <!-- Forum Card 3 -->
+            <div class="forum-card animate-on-scroll">
+                <div class="forum-header">
+                    <div class="forum-icon">🎨</div>
+                    <h3 class="forum-title">Creative Industries</h3>
+                </div>
+                <div class="forum-content">
+                    <p class="forum-description">
+                        Network with designers, artists, writers, and creative professionals.
+                    </p>
+                    <div class="forum-stats">
+                        <span class="stat-item">👥 8K+ Members</span>
+                        <span class="stat-item">💬 1.2K+ Discussions</span>
+                    </div>
+                    <a href="#" class="forum-link btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <!-- Forum Card 4 -->
+            <div class="forum-card animate-on-scroll">
+                <div class="forum-header">
+                    <div class="forum-icon">🏥</div>
+                    <h3 class="forum-title">Healthcare & Science</h3>
+                </div>
+                <div class="forum-content">
+                    <p class="forum-description">
+                        Connect with medical professionals, researchers, and healthcare innovators.
+                    </p>
+                    <div class="forum-stats">
+                        <span class="stat-item">👥 10K+ Members</span>
+                        <span class="stat-item">💬 1.5K+ Discussions</span>
+                    </div>
+                    <a href="#" class="forum-link btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <!-- Forum Card 5 -->
+            <div class="forum-card animate-on-scroll">
+                <div class="forum-header">
+                    <div class="forum-icon">🌱</div>
+                    <h3 class="forum-title">Sustainability & Environment</h3>
+                </div>
+                <div class="forum-content">
+                    <p class="forum-description">
+                        Discuss climate change, sustainable practices, renewable energy, and eco-innovation.
+                    </p>
+                    <div class="forum-stats">
+                        <span class="stat-item">👥 6K+ Members</span>
+                        <span class="stat-item">💬 900+ Discussions</span>
+                    </div>
+                    <a href="#" class="forum-link btn btn-outline">Join Community</a>
+                </div>
+            </div>
+
+            <!-- Forum Card 6 -->
+            <div class="forum-card animate-on-scroll">
+                <div class="forum-header">
+                    <div class="forum-icon">🧠</div>
+                    <h3 class="forum-title">Professional Development</h3>
+                </div>
+                <div class="forum-content">
+                    <p class="forum-description">
+                        Share learning resources, career advice, mentorship, and skill-building strategies.
+                    </p>
+                    <div class="forum-stats">
+                        <span class="stat-item">👥 9K+ Members</span>
+                        <span class="stat-item">💬 1.1K+ Discussions</span>
+                    </div>
+                    <a href="#" class="forum-link btn btn-outline">Join Community</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="forums-cta animate-on-scroll">
+            <p class="forums-message">
+                Discover more specialized communities tailored to your professional interests.
+            </p>
+            <a href="#all-communities" class="btn btn-primary">Browse All Communities</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Mentorship Program -->
+    <section class="mentorship-program">
+        <div class="container">
+            <div class="mentorship-content">
+                <div class="mentorship-text animate-on-scroll">
+                    <h2 class="mentorship-title">Premium Mentorship Program</h2>
+                    <p class="mentorship-description">
+                        Connect with experienced professionals who can guide your career journey. 
+                        Our AI-powered matching system ensures you're paired with the right mentor.
+                    </p>
+                    
+                    <div class="mentorship-features">
+                        <div class="feature animate-on-scroll">
+                            <div class="feature-icon">🎯</div>
+                            <div class="feature-content">
+                                <h4 class="feature-title">Personalized Matching</h4>
+                                <p class="feature-description">
+                                    Get matched with mentors based on your goals, industry, and experience level.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature animate-on-scroll">
+                            <div class="feature-icon">📅</div>
+                            <div class="feature-content">
+                                <h4 class="feature-title">Flexible Scheduling</h4>
+                                <p class="feature-description">
+                                    Schedule sessions at your convenience with mentors across different time zones.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature animate-on-scroll">
+                            <div class="feature-icon">📊</div>
+                            <div class="feature-content">
+                                <h4 class="feature-title">Progress Tracking</h4>
+                                <p class="feature-description">
+                                    Monitor your growth with built-in progress tracking and milestone achievements.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mentorship-stats animate-on-scroll">
+                        <div class="mentorship-stat">
+                            <span class="stat-number" data-count="3500">0</span>
+                            <span class="stat-label">Active Mentors</span>
+                        </div>
+                        <div class="mentorship-stat">
+                            <span class="stat-number" data-count="12000">0</span>
+                            <span class="stat-label">Mentorship Sessions</span>
+                        </div>
+                        <div class="mentorship-stat">
+                            <span class="stat-number" data-count="94">0</span>
+                            <span class="stat-label">Success Rate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mentorship-image animate-on-scroll">
+                    <div class="mentorship-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                             alt="Mentorship session in progress" 
+                             class="mentorship-img">
+                        <div class="mentorship-testimonial">
+                            <p class="testimonial-text">
+                                "My mentor helped me transition from marketing to product management. The guidance was invaluable!"
+                            </p>
+                            <div class="testimonial-author">
+                                <span class="author-name">Alex Morgan</span>
+                                <span class="author-role">Product Manager @ TechCorp</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mentorship-cta animate-on-scroll">
+                <a href="login.html?action=signup&service=mentorship" class="btn btn-primary btn-large">
+                    <span class="btn-icon">🤝</span>
+                    <span class="btn-text">Start Your Mentorship Journey</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events & Webinars -->
+<section class="events-webinars">
+    <div class="container">
+        <div class="section-header animate-on-scroll">
+            <h2 class="section-title">Events & Professional Webinars</h2>
+            <p class="section-subtitle">
+                Join our curated events featuring industry leaders, skill-building workshops, and networking opportunities.
+            </p>
+        </div>
+
+        <div class="events-filter animate-on-scroll">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Events</button>
+                <button class="filter-btn" data-filter="webinar">Webinars</button>
+                <button class="filter-btn" data-filter="workshop">Workshops</button>
+                <button class="filter-btn" data-filter="conference">Conferences</button>
+                <button class="filter-btn" data-filter="networking">Networking</button>
+            </div>
+        </div>
+
+        <div class="events-grid">
+            <!-- Event 1 -->
+            <div class="event-card animate-on-scroll" data-category="webinar">
+                <div class="event-badge">Webinar</div>
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="AI in Business webinar">
+                    <div class="event-date">
+                        <span class="date-day">18</span>
+                        <span class="date-month">NOV</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3 class="event-title">AI in Modern Business</h3>
+                    <p class="event-description">
+                        Learn how artificial intelligence is transforming industries and creating new opportunities.
+                    </p>
+                    <div class="event-details">
+                        <span class="detail-item">⏰ 2:00 PM EST</span>
+                        <span class="detail-item">🌐 Virtual</span>
+                        <span class="detail-item">🎤 Sarah Johnson</span>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-outline btn-small">Add to Calendar</button>
+                        <button class="btn btn-primary btn-small">Register Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 2 -->
+            <div class="event-card animate-on-scroll" data-category="workshop">
+                <div class="event-badge">Workshop</div>
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Leadership workshop">
+                    <div class="event-date">
+                        <span class="date-day">25</span>
+                        <span class="date-month">NOV</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3 class="event-title">Leadership Excellence</h3>
+                    <p class="event-description">
+                        Hands-on workshop for developing essential leadership skills in the digital age.
+                    </p>
+                    <div class="event-details">
+                        <span class="detail-item">⏰ 10:00 AM EST</span>
+                        <span class="detail-item">📍 New York</span>
+                        <span class="detail-item">🎤 Michael Chen</span>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-outline btn-small">Add to Calendar</button>
+                        <button class="btn btn-primary btn-small">Register Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 3 -->
+            <div class="event-card animate-on-scroll" data-category="conference">
+                <div class="event-badge">Conference</div>
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Tech conference">
+                    <div class="event-date">
+                        <span class="date-day">05</span>
+                        <span class="date-month">DEC</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3 class="event-title">Global Tech Summit 2024</h3>
+                    <p class="event-description">
+                        Annual gathering of technology leaders discussing innovation and future trends.
+                    </p>
+                    <div class="event-details">
+                        <span class="detail-item">⏰ 9:00 AM PST</span>
+                        <span class="detail-item">📍 San Francisco</span>
+                        <span class="detail-item">👥 500+ Attendees</span>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-outline btn-small">Add to Calendar</button>
+                        <button class="btn btn-primary btn-small">Register Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 4 -->
+            <div class="event-card animate-on-scroll" data-category="networking">
+                <div class="event-badge">Networking</div>
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1551836026-d5c2c3af8f6d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Networking event">
+                    <div class="event-date">
+                        <span class="date-day">12</span>
+                        <span class="date-month">DEC</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3 class="event-title">Startup Founders Mixer</h3>
+                    <p class="event-description">
+                        Connect with fellow entrepreneurs, investors, and startup ecosystem leaders.
+                    </p>
+                    <div class="event-details">
+                        <span class="detail-item">⏰ 6:00 PM EST</span>
+                        <span class="detail-item">📍 London</span>
+                        <span class="detail-item">👥 200+ Founders</span>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-outline btn-small">Add to Calendar</button>
+                        <button class="btn btn-primary btn-small">Register Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 5 (New) -->
+            <div class="event-card animate-on-scroll" data-category="webinar">
+                <div class="event-badge">Webinar</div>
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1605902711622-cfb43c4439b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="Marketing webinar">
+                    <div class="event-date">
+                        <span class="date-day">20</span>
+                        <span class="date-month">DEC</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3 class="event-title">Digital Marketing Trends 2026</h3>
+                    <p class="event-description">
+                        Explore the latest digital marketing strategies and tools for business growth.
+                    </p>
+                    <div class="event-details">
+                        <span class="detail-item">⏰ 3:00 PM EST</span>
+                        <span class="detail-item">🌐 Virtual</span>
+                        <span class="detail-item">🎤 Laura Smith</span>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-outline btn-small">Add to Calendar</button>
+                        <button class="btn btn-primary btn-small">Register Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event 6 (New) -->
+            <div class="event-card animate-on-scroll" data-category="workshop">
+                <div class="event-badge">Workshop</div>
+                <div class="event-image">
+                    <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                         alt="UX/UI workshop">
+                    <div class="event-date">
+                        <span class="date-day">28</span>
+                        <span class="date-month">DEC</span>
+                    </div>
+                </div>
+                <div class="event-content">
+                    <h3 class="event-title">UX/UI Design Workshop</h3>
+                    <p class="event-description">
+                        Practical workshop on creating user-centric interfaces and improving UX design skills.
+                    </p>
+                    <div class="event-details">
+                        <span class="detail-item">⏰ 11:00 AM EST</span>
+                        <span class="detail-item">📍 Boston</span>
+                        <span class="detail-item">🎤 Kevin Brown</span>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn btn-outline btn-small">Add to Calendar</button>
+                        <button class="btn btn-primary btn-small">Register Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="events-cta animate-on-scroll">
+            <a href="#all-events" class="btn btn-secondary">View Event Calendar</a>
+            <a href="login.html?action=signup" class="btn btn-primary">Create Your Own Event</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Premium Features -->
+    <section class="premium-features" id="plans">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Premium Membership Plans</h2>
+                <p class="section-subtitle">
+                    Choose the plan that best fits your professional needs and growth aspirations.
+                </p>
+            </div>
+
+            <div class="pricing-plans">
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <h3 class="plan-title">Starter</h3>
+                        <div class="plan-price">
+                            <span class="price-amount">Free</span>
+                            <span class="price-period">Forever</span>
+                        </div>
+                        <p class="plan-description">Perfect for exploring professional networking</p>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Basic Profile & Connections</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Join 3 Communities</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Access to Free Events</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <span class="feature-icon">✗</span>
+                            <span class="feature-text">Priority Support</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <span class="feature-icon">✗</span>
+                            <span class="feature-text">Advanced Analytics</span>
+                        </div>
+                    </div>
+                    <div class="pricing-cta">
+                        <a href="login.html?action=signup" class="btn btn-outline">Get Started Free</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card featured animate-on-scroll">
+                    <div class="pricing-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-title">Professional</h3>
+                        <div class="plan-price">
+                            <span class="price-amount">$29</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p class="plan-description">Ideal for serious career growth</p>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Everything in Starter</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Unlimited Communities</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Premium Events Access</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Priority Support</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Basic Analytics</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Mentorship Matching</span>
+                        </div>
+                    </div>
+                    <div class="pricing-cta">
+                        <a href="login.html?action=signup&plan=professional" class="btn btn-primary">Start 14-Day Trial</a>
+                    </div>
+                </div>
+
+                <div class="pricing-card animate-on-scroll">
+                    <div class="pricing-header">
+                        <h3 class="plan-title">Enterprise</h3>
+                        <div class="plan-price">
+                            <span class="price-amount">$99</span>
+                            <span class="price-period">/month</span>
+                        </div>
+                        <p class="plan-description">For teams and organizations</p>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Everything in Professional</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Team Management</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Advanced Analytics</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Dedicated Success Manager</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">Custom Training</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">✓</span>
+                            <span class="feature-text">API Access</span>
+                        </div>
+                    </div>
+                    <div class="pricing-cta">
+                        <a href="contact.html#enterprise" class="btn btn-outline">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pricing-comparison animate-on-scroll">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Starter</th>
+                            <th>Professional</th>
+                            <th>Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Maximum Connections</td>
+                            <td>500</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Community Access</td>
+                            <td>3 Communities</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Event Registration</td>
+                            <td>5/month</td>
+                            <td>Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Mentorship Sessions</td>
+                            <td>-</td>
+                            <td>2/month</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Analytics Dashboard</td>
+                            <td>Basic</td>
+                            <td>Advanced</td>
+                            <td>Enterprise</td>
+                        </tr>
+                        <tr>
+                            <td>Priority Support</td>
+                            <td>-</td>
+                            <td>✓</td>
+                            <td>24/7 Dedicated</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">
+                    Find answers to common questions about our services and membership plans.
+                </p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-column">
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3 class="question-text">How does the mentorship matching work?</h3>
+                            <span class="question-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="answer-text">
+                                Our AI-powered algorithm analyzes your profile, career goals, industry, and experience level to match you with compatible mentors. You can review mentor profiles and schedule introductory calls before committing to a mentorship relationship.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3 class="question-text">Can I cancel my subscription anytime?</h3>
+                            <span class="question-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="answer-text">
+                                Yes, you can cancel your subscription at any time. When you cancel, you'll continue to have access to premium features until the end of your billing period. No hidden fees or cancellation charges.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3 class="question-text">Are the events recorded?</h3>
+                            <span class="question-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="answer-text">
+                                Most webinars and workshops are recorded and made available to members within 24 hours. Conference sessions may vary, but we strive to provide recordings for all major events to our premium members.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-column">
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3 class="question-text">How do I join communities?</h3>
+                            <span class="question-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="answer-text">
+                                Browse our community directory, filter by industry or interest, and click "Join Community." Some exclusive communities may require approval or have specific membership criteria.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3 class="question-text">What payment methods do you accept?</h3>
+                            <span class="question-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="answer-text">
+                                We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers for annual plans. Enterprise plans also support purchase orders and invoicing.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item animate-on-scroll">
+                        <div class="faq-question">
+                            <h3 class="question-text">Is there a free trial for premium features?</h3>
+                            <span class="question-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            <p class="answer-text">
+                                Yes, the Professional plan includes a 14-day free trial. The Enterprise plan offers a 30-day pilot program with full features and dedicated support.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-cta animate-on-scroll">
+                <p class="cta-text">
+                    Still have questions? Our support team is here to help.
+                </p>
+                <a href="contact.html" class="btn btn-primary">Contact Support</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service CTA -->
+    <section class="service-cta">
+        <div class="container">
+            <div class="cta-content animate-on-scroll">
+                <h2 class="cta-title">Ready to Accelerate Your Professional Growth?</h2>
+                <p class="cta-description">
+                    Join thousands of professionals who are already leveraging InterConnectPro's services 
+                    to advance their careers and expand their networks.
+                </p>
+                <div class="cta-actions">
+                    <a href="login.html?action=signup" class="btn btn-primary btn-large">
+                        <span class="btn-icon">🚀</span>
+                        <span class="btn-text">Start Free Trial</span>
+                    </a>
+                    <a href="contact.html" class="btn btn-outline btn-large">
+                        <span class="btn-icon">📞</span>
+                        <span class="btn-text">Schedule a Demo</span>
+                    </a>
+                </div>
+                <p class="cta-note">No credit card required • 14-day free trial • Cancel anytime</p>
+            </div>
+        </div>
+        <div class="cta-gradient"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-mark footer-logo-mark">
+                            <div class="network-node node-1"></div>
+                            <div class="network-node node-2"></div>
+                            <div class="network-node node-3"></div>
+                        </div>
+                        <span class="footer-logo-text">Inter<span class="logo-highlight">Connect</span><span class="logo-pro">Pro</span></span>
+                    </div>
+                    <p class="footer-description">
+                        Empowering professionals worldwide with premium networking tools, mentorship, and career growth resources.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Platform</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#features">Networking</a></li>
+                        <li><a href="#mentorship">Mentorship</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#plans">Premium Plans</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li>📍 123 Business Ave, Suite 100</li>
+                        <li>📧 support@interconnectpro.com</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>🕒 Mon-Fri 9AM-6PM EST</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 InterConnectPro. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Use</a>
+                    <a href="#">Cookie Policy</a>
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="services.js"></script>
+</body>
+</html>

@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | InterConnect</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/connected-people.png">
+    <style>
+        /* Critical CSS for dashboard */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background-color: var(--bg-secondary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        :root {
+            --primary-500: #4361ee;
+            --primary-600: #3a0ca3;
+            --secondary-500: #4cc9f0;
+            --secondary-600: #0284c7;
+            --accent-500: #f72585;
+            --success-500: #06d6a0;
+            --warning-500: #ffd166;
+            --error-500: #ef476f;
+            --text-primary: #1e293b;
+            --text-secondary: #64748b;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f8fafc;
+            --bg-card: #ffffff;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.12);
+            --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+            --radius-md: 8px;
+            --radius-lg: 12px;
+            --transition: 0.3s ease;
+        }
+
+        [data-theme="dark"] {
+            --primary-500: #5a7dff;
+            --primary-600: #4a1db6;
+            --secondary-500: #60d9f0;
+            --secondary-600: #039be5;
+            --accent-500: #ff4d9e;
+            --text-primary: #f1f5f9;
+            --text-secondary: #94a3b8;
+            --bg-primary: #0f172a;
+            --bg-secondary: #1e293b;
+            --bg-card: #1e293b;
+            --border-color: #334155;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .js-loading {
+            opacity: 0;
+            visibility: hidden;
+        }
+
+        .loaded {
+            opacity: 1;
+            visibility: visible;
+            transition: opacity 0.5s ease;
+        }
+
+        /* Skip link */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-500);
+            color: white;
+            padding: 8px 16px;
+            text-decoration: none;
+            border-radius: var(--radius-md);
+            z-index: 1001;
+        }
+
+        .skip-link:focus {
+            top: 20px;
+        }
+    </style>
+</head>
+<body class="js-loading">
+    <!-- Skip Navigation -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Auth Check Overlay -->
+    <div class="auth-check-overlay" id="authCheckOverlay">
+        <div class="auth-check-spinner"></div>
+        <p>Verifying your session...</p>
+    </div>
+
+    <!-- Dashboard Layout -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar" id="dashboardSidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <a href="index.html" class="logo">
+                        <div class="logo-icon">IC</div>
+                        <div class="logo-text">
+                            <span class="logo-primary">Inter</span>
+                            <span class="logo-secondary">Connect</span>
+                        </div>
+                    </a>
+                </div>
+                <button class="sidebar-close" id="sidebarClose" aria-label="Close sidebar">
+                    <span class="close-icon">×</span>
+                </button>
+            </div>
+
+            <!-- User Profile Summary -->
+            <div class="user-profile-summary">
+                <div class="profile-avatar" id="userAvatar">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                         alt="User profile" 
+                         onerror="this.src='https://ui-avatars.com/api/?name=User&background=4361ee&color=fff'">
+                </div>
+                <div class="profile-info">
+                    <h3 class="profile-name" id="userName">Alex Johnson</h3>
+                    <p class="profile-title" id="userTitle">Senior Developer</p>
+                    <p class="profile-member-since">Member since <span id="memberSince">2023</span></p>
+                </div>
+                <div class="profile-status">
+                    <span class="status-indicator active"></span>
+                    <span class="status-text">Online</span>
+                </div>
+            </div>
+
+            <!-- Navigation -->
+            <nav class="sidebar-nav" aria-label="Dashboard navigation">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#welcome" class="nav-link active" data-section="welcome">
+                            <span class="nav-icon">🏠</span>
+                            <span class="nav-text">Dashboard</span>
+                            <span class="nav-badge" id="welcomeBadge"></span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#profile" class="nav-link" data-section="profile">
+                            <span class="nav-icon">👤</span>
+                            <span class="nav-text">Profile</span>
+                            <span class="nav-badge badge-warning" id="profileBadge">3</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#groups" class="nav-link" data-section="groups">
+                            <span class="nav-icon">👥</span>
+                            <span class="nav-text">My Groups</span>
+                            <span class="nav-badge" id="groupsBadge">12</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#events" class="nav-link" data-section="events">
+                            <span class="nav-icon">📅</span>
+                            <span class="nav-text">Events</span>
+                            <span class="nav-badge badge-primary" id="eventsBadge">5</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#messages" class="nav-link" data-section="messages">
+                            <span class="nav-icon">💬</span>
+                            <span class="nav-text">Messages</span>
+                            <span class="nav-badge badge-primary pulse" id="messagesBadge">3</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#notifications" class="nav-link" data-section="notifications">
+                            <span class="nav-icon">🔔</span>
+                            <span class="nav-text">Notifications</span>
+                            <span class="nav-badge badge-error pulse" id="notificationsBadge">7</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#resources" class="nav-link" data-section="resources">
+                            <span class="nav-icon">📚</span>
+                            <span class="nav-text">Resources</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#settings" class="nav-link" data-section="settings">
+                            <span class="nav-icon">⚙️</span>
+                            <span class="nav-text">Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Quick Stats -->
+            <div class="sidebar-stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="connectionsCount">147</div>
+                    <div class="stat-label">Connections</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="eventsAttended">23</div>
+                    <div class="stat-label">Events</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="mentorships">5</div>
+                    <div class="stat-label">Mentorships</div>
+                </div>
+            </div>
+
+            <!-- Logout Section -->
+            <div class="sidebar-footer">
+                <button class="btn-logout" id="logoutButton">
+                    <span class="logout-icon">🚪</span>
+                    <span class="logout-text">Log Out</span>
+                </button>
+                <div class="theme-toggle-container">
+                    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                        <span class="theme-icon sun">☀️</span>
+                        <span class="theme-icon moon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Mobile Header -->
+        <header class="dashboard-mobile-header" id="mobileHeader">
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+            <div class="mobile-logo">
+                <span class="logo-icon">IC</span>
+            </div>
+            <div class="mobile-actions">
+                <button class="notifications-toggle" id="mobileNotifications" aria-label="Notifications">
+                    <span class="notification-icon">🔔</span>
+                    <span class="notification-badge pulse">7</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="dashboard-main" id="main-content">
+            <!-- Welcome Panel -->
+            <section class="dashboard-section active" id="welcome">
+                <div class="section-header">
+                    <h1 class="section-title">Welcome back, <span id="welcomeName">Alex</span>!</h1>
+                    <p class="section-subtitle">Here's what's happening in your network today</p>
+                </div>
+
+                <div class="welcome-stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-content">
+                            <h3>Network Growth</h3>
+                            <div class="stat-number" id="networkGrowth">+12%</div>
+                            <p class="stat-change">From last month</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">📈</div>
+                        <div class="stat-content">
+                            <h3>Profile Views</h3>
+                            <div class="stat-number" id="profileViews">247</div>
+                            <p class="stat-change">This month</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">🤝</div>
+                        <div class="stat-content">
+                            <h3>Connection Requests</h3>
+                            <div class="stat-number" id="connectionRequests">8</div>
+                            <p class="stat-change">Awaiting review</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-content">
+                            <h3>Goals Progress</h3>
+                            <div class="stat-number" id="goalsProgress">75%</div>
+                            <p class="stat-change">Annual target</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="quick-actions">
+                    <h2 class="actions-title">Quick Actions</h2>
+                    <div class="actions-grid">
+                        <button class="action-btn" id="findConnectionsBtn">
+                            <span class="action-icon">🔍</span>
+                            <span class="action-text">Find Connections</span>
+                        </button>
+                        <button class="action-btn" id="joinEventBtn">
+                            <span class="action-icon">📅</span>
+                            <span class="action-text">Join Event</span>
+                        </button>
+                        <button class="action-btn" id="shareUpdateBtn">
+                            <span class="action-icon">📢</span>
+                            <span class="action-text">Share Update</span>
+                        </button>
+                        <button class="action-btn" id="requestMentorBtn">
+                            <span class="action-icon">👨‍🏫</span>
+                            <span class="action-text">Find Mentor</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="recent-activity">
+                    <div class="activity-header">
+                        <h2>Recent Activity</h2>
+                        <button class="view-all-btn" id="viewAllActivity">View All</button>
+                    </div>
+                    <div class="activity-list" id="activityList">
+                        <!-- Activity items will be loaded via JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Profile Overview -->
+            <section class="dashboard-section" id="profile">
+                <div class="section-header">
+                    <h1 class="section-title">Profile Overview</h1>
+                    <p class="section-subtitle">Manage your professional presence</p>
+                </div>
+
+                <div class="profile-content">
+                    <div class="profile-main">
+                        <div class="profile-header">
+                            <div class="profile-avatar-large">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                     alt="Alex Johnson"
+                                     onerror="this.src='https://ui-avatars.com/api/?name=Alex+Johnson&background=4361ee&color=fff&size=400'">
+                                <button class="avatar-upload-btn" id="uploadAvatar">📷</button>
+                            </div>
+                            <div class="profile-header-info">
+                                <h2 id="profileFullName">Alex Johnson</h2>
+                                <p class="profile-headline" id="profileHeadline">Senior Full Stack Developer | React & Node.js Expert</p>
+                                <div class="profile-location">
+                                    <span class="location-icon">📍</span>
+                                    <span id="profileLocation">San Francisco, CA</span>
+                                </div>
+                                <div class="profile-completion">
+                                    <div class="completion-bar">
+                                        <div class="completion-progress" style="width: 85%"></div>
+                                    </div>
+                                    <span class="completion-text">Profile 85% complete</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Profile Sections -->
+                        <div class="profile-sections">
+                            <div class="profile-section">
+                                <h3>About</h3>
+                                <p id="profileAbout">Passionate developer with 8+ years of experience building scalable web applications. Currently specializing in React, Node.js, and cloud technologies.</p>
+                                <button class="edit-btn" data-section="about">Edit</button>
+                            </div>
+
+                            <div class="profile-section">
+                                <h3>Skills & Expertise</h3>
+                                <div class="skills-list" id="skillsList">
+                                    <!-- Skills will be loaded via JS -->
+                                </div>
+                                <button class="add-btn" id="addSkillBtn">Add Skill</button>
+                            </div>
+
+                            <div class="profile-section">
+                                <h3>Experience</h3>
+                                <div class="experience-list" id="experienceList">
+                                    <!-- Experience items will be loaded via JS -->
+                                </div>
+                                <button class="add-btn" id="addExperienceBtn">Add Experience</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-sidebar">
+                        <div class="profile-widget">
+                            <h3>Profile Visibility</h3>
+                            <div class="visibility-control">
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="profileVisibility" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                                <span class="toggle-label">Public Profile</span>
+                            </div>
+                            <p class="widget-note">Your profile is visible to all InterConnect members</p>
+                        </div>
+
+                        <div class="profile-widget">
+                            <h3>Contact Information</h3>
+                            <ul class="contact-list">
+                                <li>
+                                    <span class="contact-icon">📧</span>
+                                    <span id="profileEmail">alex.johnson@example.com</span>
+                                </li>
+                                <li>
+                                    <span class="contact-icon">📱</span>
+                                    <span id="profilePhone">+1 (555) 123-4567</span>
+                                </li>
+                                <li>
+                                    <span class="contact-icon">🔗</span>
+                                    <a href="#" id="profileLinkedIn">LinkedIn Profile</a>
+                                </li>
+                            </ul>
+                            <button class="edit-btn" data-section="contact">Edit</button>
+                        </div>
+
+                        <div class="profile-widget">
+                            <h3>Profile Badges</h3>
+                            <div class="badges-grid">
+                                <div class="badge-item">
+                                    <span class="badge-icon">⭐</span>
+                                    <span class="badge-name">Top Contributor</span>
+                                </div>
+                                <div class="badge-item">
+                                    <span class="badge-icon">🤝</span>
+                                    <span class="badge-name">Verified Mentor</span>
+                                </div>
+                                <div class="badge-item">
+                                    <span class="badge-icon">🏆</span>
+                                    <span class="badge-name">Event Organizer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Groups Section -->
+            <section class="dashboard-section" id="groups">
+                <div class="section-header">
+                    <h1 class="section-title">My Groups</h1>
+                    <p class="section-subtitle">Connect with professionals in your interest areas</p>
+                    <button class="btn-primary" id="createGroupBtn">+ Create New Group</button>
+                </div>
+
+                <div class="groups-container">
+                    <div class="groups-header">
+                        <div class="group-tabs">
+                            <button class="group-tab active" data-tab="joined">Joined (12)</button>
+                            <button class="group-tab" data-tab="admin">Admin (2)</button>
+                            <button class="group-tab" data-tab="pending">Pending (3)</button>
+                        </div>
+                        <div class="group-search">
+                            <input type="text" placeholder="Search groups..." id="groupSearch">
+                            <span class="search-icon">🔍</span>
+                        </div>
+                    </div>
+
+                    <div class="groups-grid" id="groupsGrid">
+                        <!-- Groups will be loaded via JS -->
+                    </div>
+
+                    <div class="group-recommendations">
+                        <h3>Recommended Groups</h3>
+                        <div class="recommendations-list" id="recommendationsList">
+                            <!-- Recommendations will be loaded via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Events Section -->
+            <section class="dashboard-section" id="events">
+                <div class="section-header">
+                    <h1 class="section-title">Events & Webinars</h1>
+                    <p class="section-subtitle">Upcoming events in your network</p>
+                    <button class="btn-primary" id="browseEventsBtn">Browse All Events</button>
+                </div>
+
+                <div class="events-container">
+                    <div class="events-calendar">
+                        <div class="calendar-header">
+                            <button class="calendar-nav" id="prevMonth">←</button>
+                            <h3 id="currentMonth">February 2024</h3>
+                            <button class="calendar-nav" id="nextMonth">→</button>
+                        </div>
+                        <div class="calendar-grid" id="calendarGrid">
+                            <!-- Calendar will be generated via JS -->
+                        </div>
+                    </div>
+
+                    <div class="events-list">
+                        <div class="events-tabs">
+                            <button class="events-tab active" data-tab="upcoming">Upcoming</button>
+                            <button class="events-tab" data-tab="registered">Registered</button>
+                            <button class="events-tab" data-tab="past">Past Events</button>
+                        </div>
+                        <div class="events-cards" id="eventsCards">
+                            <!-- Event cards will be loaded via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Messages Section -->
+            <section class="dashboard-section" id="messages">
+                <div class="section-header">
+                    <h1 class="section-title">Messages</h1>
+                    <p class="section-subtitle">Connect with your network</p>
+                    <button class="btn-primary" id="newMessageBtn">+ New Message</button>
+                </div>
+
+                <div class="messages-container">
+                    <div class="conversations-list" id="conversationsList">
+                        <!-- Conversations will be loaded via JS -->
+                    </div>
+                    
+                    <div class="message-view">
+                        <div class="message-header">
+                            <div class="message-recipient">
+                                <div class="recipient-avatar">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                         alt="Sarah Chen">
+                                </div>
+                                <div class="recipient-info">
+                                    <h4>Sarah Chen</h4>
+                                    <p class="recipient-status">Online</p>
+                                </div>
+                            </div>
+                            <button class="message-actions-btn" aria-label="Message actions">⋯</button>
+                        </div>
+                        
+                        <div class="messages-window" id="messagesWindow">
+                            <!-- Messages will be loaded via JS -->
+                        </div>
+                        
+                        <div class="message-input">
+                            <input type="text" placeholder="Type your message..." id="messageInput">
+                            <button class="send-btn" id="sendMessageBtn" aria-label="Send message">➤</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Notifications Section -->
+            <section class="dashboard-section" id="notifications">
+                <div class="section-header">
+                    <h1 class="section-title">Notifications</h1>
+                    <p class="section-subtitle">Stay updated with your network activity</p>
+                    <button class="btn-secondary" id="markAllReadBtn">Mark All as Read</button>
+                </div>
+
+                <div class="notifications-container">
+                    <div class="notifications-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="unread">Unread</button>
+                        <button class="filter-btn" data-filter="mentions">Mentions</button>
+                        <button class="filter-btn" data-filter="events">Events</button>
+                        <button class="filter-btn" data-filter="connections">Connections</button>
+                    </div>
+
+                    <div class="notifications-list" id="notificationsList">
+                        <!-- Notifications will be loaded via JS -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Resources Section -->
+            <section class="dashboard-section" id="resources">
+                <div class="section-header">
+                    <h1 class="section-title">Learning Resources</h1>
+                    <p class="section-subtitle">Grow your skills with our curated resources</p>
+                </div>
+
+                <div class="resources-container">
+                    <div class="resources-categories">
+                        <div class="category active" data-category="all">
+                            <span class="category-icon">📚</span>
+                            <span class="category-name">All Resources</span>
+                        </div>
+                        <div class="category" data-category="articles">
+                            <span class="category-icon">📄</span>
+                            <span class="category-name">Articles</span>
+                        </div>
+                        <div class="category" data-category="videos">
+                            <span class="category-icon">🎬</span>
+                            <span class="category-name">Videos</span>
+                        </div>
+                        <div class="category" data-category="courses">
+                            <span class="category-icon">🎓</span>
+                            <span class="category-name">Courses</span>
+                        </div>
+                        <div class="category" data-category="tools">
+                            <span class="category-icon">🛠️</span>
+                            <span class="category-name">Tools</span>
+                        </div>
+                    </div>
+
+                    <div class="resources-grid" id="resourcesGrid">
+                        <!-- Resources will be loaded via JS -->
+                    </div>
+
+                    <div class="download-center">
+                        <h3>Download Center</h3>
+                        <div class="download-list" id="downloadList">
+                            <!-- Downloads will be loaded via JS -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Settings Section -->
+            <section class="dashboard-section" id="settings">
+                <div class="section-header">
+                    <h1 class="section-title">Account Settings</h1>
+                    <p class="section-subtitle">Manage your account and preferences</p>
+                </div>
+
+                <div class="settings-container">
+                    <div class="settings-sidebar">
+                        <button class="settings-tab active" data-tab="account">Account</button>
+                        <button class="settings-tab" data-tab="privacy">Privacy</button>
+                        <button class="settings-tab" data-tab="notifications">Notifications</button>
+                        <button class="settings-tab" data-tab="billing">Billing</button>
+                        <button class="settings-tab" data-tab="security">Security</button>
+                        <button class="settings-tab" data-tab="preferences">Preferences</button>
+                    </div>
+
+                    <div class="settings-content">
+                        <!-- Account Settings -->
+                        <div class="settings-panel active" id="accountPanel">
+                            <h3>Account Information</h3>
+                            <form class="settings-form" id="accountForm">
+                                <div class="form-group">
+                                    <label for="settingsName">Full Name</label>
+                                    <input type="text" id="settingsName" value="Alex Johnson">
+                                </div>
+                                <div class="form-group">
+                                    <label for="settingsEmail">Email Address</label>
+                                    <input type="email" id="settingsEmail" value="alex.johnson@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="settingsPhone">Phone Number</label>
+                                    <input type="tel" id="settingsPhone" value="+1 (555) 123-4567">
+                                </div>
+                                <div class="form-group">
+                                    <label for="settingsLocation">Location</label>
+                                    <input type="text" id="settingsLocation" value="San Francisco, CA">
+                                </div>
+                                <button type="submit" class="btn-primary">Save Changes</button>
+                            </form>
+                        </div>
+
+                        <!-- Privacy Settings -->
+                        <div class="settings-panel" id="privacyPanel">
+                            <h3>Privacy Settings</h3>
+                            <div class="privacy-options">
+                                <div class="privacy-option">
+                                    <div class="option-info">
+                                        <h4>Profile Visibility</h4>
+                                        <p>Who can see your profile information</p>
+                                    </div>
+                                    <select class="privacy-select" id="profileVisibilitySelect">
+                                        <option value="public">Public (All members)</option>
+                                        <option value="connections">Connections only</option>
+                                        <option value="private">Private</option>
+                                    </select>
+                                </div>
+                                <div class="privacy-option">
+                                    <div class="option-info">
+                                        <h4>Activity Visibility</h4>
+                                        <p>Who can see your activity and posts</p>
+                                    </div>
+                                    <select class="privacy-select" id="activityVisibilitySelect">
+                                        <option value="public">Public</option>
+                                        <option value="connections">Connections only</option>
+                                        <option value="private">Private</option>
+                                    </select>
+                                </div>
+                                <div class="privacy-option">
+                                    <div class="option-info">
+                                        <h4>Connection Requests</h4>
+                                        <p>Who can send you connection requests</p>
+                                    </div>
+                                    <select class="privacy-select" id="connectionRequestsSelect">
+                                        <option value="all">All members</option>
+                                        <option value="2nd">2nd degree connections</option>
+                                        <option value="groups">Group members only</option>
+                                    </select>
+                                </div>
+                                <button class="btn-primary" id="savePrivacyBtn">Save Privacy Settings</button>
+                            </div>
+                        </div>
+
+                        <!-- Notification Settings -->
+                        <div class="settings-panel" id="notificationsPanel">
+                            <h3>Notification Preferences</h3>
+                            <div class="notification-options">
+                                <div class="notification-option">
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <div class="option-details">
+                                        <h4>Email Notifications</h4>
+                                        <p>Receive notifications via email</p>
+                                    </div>
+                                </div>
+                                <div class="notification-option">
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <div class="option-details">
+                                        <h4>Push Notifications</h4>
+                                        <p>Receive push notifications in browser</p>
+                                    </div>
+                                </div>
+                                <div class="notification-option">
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <div class="option-details">
+                                        <h4>Message Notifications</h4>
+                                        <p>Get notified about new messages</p>
+                                    </div>
+                                </div>
+                                <div class="notification-option">
+                                    <label class="switch">
+                                        <input type="checkbox" checked>
+                                        <span class="slider"></span>
+                                    </label>
+                                    <div class="option-details">
+                                        <h4>Event Reminders</h4>
+                                        <p>Reminders for upcoming events</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Billing Settings -->
+                        <div class="settings-panel" id="billingPanel">
+                            <h3>Billing Information</h3>
+                            <div class="billing-status">
+                                <div class="plan-card">
+                                    <h4>Current Plan</h4>
+                                    <div class="plan-name">Premium</div>
+                                    <div class="plan-price">$29.99/month</div>
+                                    <p class="plan-description">Full access to all features</p>
+                                </div>
+                                <div class="billing-details">
+                                    <h4>Billing Details</h4>
+                                    <p>Next billing date: <strong>March 15, 2024</strong></p>
+                                    <p>Payment method: <strong>Visa **** 1234</strong></p>
+                                    <button class="btn-secondary">Update Payment Method</button>
+                                    <button class="btn-secondary">View Invoice History</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Security Settings -->
+                        <div class="settings-panel" id="securityPanel">
+                            <h3>Security Settings</h3>
+                            <div class="security-options">
+                                <div class="security-option">
+                                    <h4>Change Password</h4>
+                                    <form class="password-form" id="passwordForm">
+                                        <div class="form-group">
+                                            <label for="currentPassword">Current Password</label>
+                                            <input type="password" id="currentPassword" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="newPassword">New Password</label>
+                                            <input type="password" id="newPassword" required>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="confirmPassword">Confirm New Password</label>
+                                            <input type="password" id="confirmPassword" required>
+                                        </div>
+                                        <button type="submit" class="btn-primary">Update Password</button>
+                                    </form>
+                                </div>
+                                <div class="security-option">
+                                    <h4>Two-Factor Authentication</h4>
+                                    <p>Add an extra layer of security to your account</p>
+                                    <button class="btn-secondary" id="enable2FABtn">Enable 2FA</button>
+                                </div>
+                                <div class="security-option">
+                                    <h4>Active Sessions</h4>
+                                    <p>Manage your active login sessions</p>
+                                    <button class="btn-secondary" id="viewSessionsBtn">View Sessions</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Preferences -->
+                        <div class="settings-panel" id="preferencesPanel">
+                            <h3>Preferences</h3>
+                            <div class="preferences-options">
+                                <div class="preference-option">
+                                    <h4>Language</h4>
+                                    <select class="preference-select" id="languageSelect">
+                                        <option value="en">English</option>
+                                        <option value="es">Spanish</option>
+                                        <option value="fr">French</option>
+                                        <option value="de">German</option>
+                                    </select>
+                                </div>
+                                <div class="preference-option">
+                                    <h4>Time Zone</h4>
+                                    <select class="preference-select" id="timezoneSelect">
+                                        <option value="pst">Pacific Time (PT)</option>
+                                        <option value="est">Eastern Time (ET)</option>
+                                        <option value="utc">UTC</option>
+                                    </select>
+                                </div>
+                                <div class="preference-option">
+                                    <h4>Date Format</h4>
+                                    <select class="preference-select" id="dateFormatSelect">
+                                        <option value="mm/dd/yyyy">MM/DD/YYYY</option>
+                                        <option value="dd/mm/yyyy">DD/MM/YYYY</option>
+                                        <option value="yyyy-mm-dd">YYYY-MM-DD</option>
+                                    </select>
+                                </div>
+                                <button class="btn-primary" id="savePreferencesBtn">Save Preferences</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Notifications Panel -->
+        <div class="notifications-panel" id="notificationsPanelMobile">
+            <div class="notifications-header">
+                <h3>Notifications</h3>
+                <button class="close-notifications" id="closeNotifications">×</button>
+            </div>
+            <div class="notifications-content">
+                <!-- Mobile notifications will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <!-- JavaScript -->
+    <script src="dashboard.js"></script>
+  
+    <script>
+        // Dashboard initialization
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check authentication immediately
+            if (typeof checkAuth === 'function') {
+                checkAuth();
+            }
+
+            // Initialize dashboard
+            if (typeof initializeDashboard === 'function') {
+                initializeDashboard();
+            }
+
+            // Remove loading class
+            document.body.classList.remove('js-loading');
+            document.body.classList.add('loaded');
+
+            // Theme toggle
+            const themeToggle = document.getElementById('themeToggle');
+            if (themeToggle) {
+                themeToggle.addEventListener('click', function() {
+                    const currentTheme = document.documentElement.getAttribute('data-theme');
+                    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+                    document.documentElement.setAttribute('data-theme', newTheme);
+                    localStorage.setItem('theme', newTheme);
+                });
+            }
+
+            // Load saved theme
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+        });
+
+        // Handle beforeunload for unsaved changes
+        window.addEventListener('beforeunload', function(e) {
+            // Check for unsaved changes
+            const hasUnsavedChanges = document.querySelectorAll('.form-changed').length > 0;
+            if (hasUnsavedChanges) {
+                e.preventDefault();
+                e.returnValue = 'You have unsaved changes. Are you sure you want to leave?';
+            }
+        });
+    </script>
+</body>
+</html>
